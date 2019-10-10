@@ -154,3 +154,54 @@ typography-breakpoint-constants  0.15.10  0.15.10  0.16.19  gatsby-starter-blog
 + typography-breakpoint-constants@0.16.19
 updated 1 package and audited 29559 packages in 17.317s
 found 401 vulnerabilities (14 low, 45 moderate, 342 high)
+
+npm i react react-dom
++ react@16.10.2
++ react-dom@16.10.2
+added 2 packages, updated 1 package and audited 29581 packages in 18.308s
+found 401 vulnerabilities (14 low, 45 moderate, 342 high)
+
+[Install plugins’ peer dependencies](https://www.gatsbyjs.org/docs/migrating-from-v1-to-v2/#install-plugins-peer-dependencies)
+
+npm install --save gatsby-transformer-sharp gatsby-plugin-sharp
++ gatsby-transformer-sharp@2.2.21
++ gatsby-plugin-sharp@2.2.29
+removed 4 packages, updated 2 packages and audited 29581 packages in 26.699s
+found 401 vulnerabilities (14 low, 45 moderate, 342 high)
+
+gatsby-plugin-offline
+[gatsby-plugin-offline/](https://www.gatsbyjs.org/packages/gatsby-plugin-offline/?=gatsby-plugin-offline#gatsby-plugin-offline)
+
+`gatsby-config.js`
+  `{`
+    `resolve: `gatsby-plugin-offline`,`
+    `options: {`
+      `workboxConfig: {`
+        `importWorkboxFrom: `cdn`,`
+      `},`
+    `},`
+  `},`
+
+gatsby-plugin-sharp
+[gatsby-plugin-sharp](https://www.gatsbyjs.org/packages/gatsby-plugin-sharp/?=gatsby-plugin-sharp#gatsby-plugin-sharp)
+
+
+npm install gatsby-plugin-sharp gatsby-plugin-manifest gatsby-remark-images-contentful gatsby-source-contentful gatsby-transformer-sharp gatsby-transformer-sqip
+
++ gatsby-plugin-manifest@2.2.21
++ gatsby-transformer-sharp@2.2.21
++ gatsby-plugin-sharp@2.2.29
++ gatsby-source-contentful@2.1.47
++ gatsby-remark-images-contentful@2.1.18
++ gatsby-transformer-sqip@2.1.33
+added 88 packages from 41 contributors, removed 2 packages, updated 6 packages, moved 6 packages and audited 37979 packages in 32.281s
+found 409 vulnerabilities (14 low, 50 moderate, 345 high)
+
+prismjs
+[prismjs](https://www.gatsbyjs.org/packages/gatsby-remark-prismjs/?=gatsby-remark-prismjs#gatsby-remark-prismjs)
++ prismjs@1.17.1
+added 6 packages from 2 contributors and audited 29587 packages in 19.624s
+found 401 vulnerabilities (14 low, 45 moderate, 342 high)
+
+
+
