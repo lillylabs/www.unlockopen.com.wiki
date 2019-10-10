@@ -1,6 +1,14 @@
+##I Updated Gatsby version
+npm i gatsby@latest
+
+[Read more about Gatsby version here](https://www.gatsbyjs.org/docs/migrating-from-v1-to-v2/#update-gatsby-related-packages)
+
+##I Updated Gatsby related packages
+Update Gatsby related packages
+
 What packages am I actually using?
 
-Package                          Current   Wanted   Latest  Location
+##Package                          Current   Wanted   Latest  Location
 
 color                              3.1.0    3.1.2    3.1.2  gatsby-starter-blog
 + color@3.1.2
@@ -155,12 +163,16 @@ typography-breakpoint-constants  0.15.10  0.15.10  0.16.19  gatsby-starter-blog
 updated 1 package and audited 29559 packages in 17.317s
 found 401 vulnerabilities (14 low, 45 moderate, 342 high)
 
+I Installed React
+[Install React](https://www.gatsbyjs.org/docs/migrating-from-v1-to-v2/#install-react)
+
 npm i react react-dom
 + react@16.10.2
 + react-dom@16.10.2
 added 2 packages, updated 1 package and audited 29581 packages in 18.308s
 found 401 vulnerabilities (14 low, 45 moderate, 342 high)
 
+####I installed plugins’ peer dependencies
 [Install plugins’ peer dependencies](https://www.gatsbyjs.org/docs/migrating-from-v1-to-v2/#install-plugins-peer-dependencies)
 
 npm install --save gatsby-transformer-sharp gatsby-plugin-sharp
@@ -169,7 +181,7 @@ npm install --save gatsby-transformer-sharp gatsby-plugin-sharp
 removed 4 packages, updated 2 packages and audited 29581 packages in 26.699s
 found 401 vulnerabilities (14 low, 45 moderate, 342 high)
 
-gatsby-plugin-offline
+###gatsby-plugin-offline
 [gatsby-plugin-offline/](https://www.gatsbyjs.org/packages/gatsby-plugin-offline/?=gatsby-plugin-offline#gatsby-plugin-offline)
 
 `gatsby-config.js`
