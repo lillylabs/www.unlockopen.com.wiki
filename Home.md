@@ -1,3 +1,5 @@
+What packages am I actually using?
+
 Package                          Current   Wanted   Latest  Location
 
 color                              3.1.0    3.1.2    3.1.2  gatsby-starter-blog
