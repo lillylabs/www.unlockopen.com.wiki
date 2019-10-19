@@ -31,3 +31,38 @@ so
 yarn add gatsby-source-filesystem
 
 and gatsby-config.js
+
+It works in graphiQL 😸 
+see screenshot 
+3.0_Tobie_un🚂-Make_the_markDown_41
+
+Now I will use the code example in the gatsby tutorial #7 right UNDer this headline 
+### creating-pages 
+(https://www.gatsbyjs.org/tutorial/part-seven/#creating-pages)
+
+
+It works! So far 
+see screenshot 
+3.0_Tobie_un🚂-Make_the_markDown_42
+
+I am using the supplied graphql function to query the markdown slugs I created. Then I am logging out the result of the query.
+
+
+It works! So far 
+see screenshot 
+3.0_Tobie_un🚂-..._43
+
+If I go to http://localhost:8000/sdf, I’ll see the new pages I created.
+
+
+I visit one of them and I see:
+
+TypeError: Object(...) is not a function
+BasicLayout
+src/components/BasicLayout.js:4
+
+> 4 | import Header from "./Header";
+
+Now I can pull in data from my markdown post. Change src/templates/blog-post.js to:
+
+I stop before the last step which is to link to my new pages from the index page.
