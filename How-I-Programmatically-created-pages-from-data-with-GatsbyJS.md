@@ -74,3 +74,7 @@ src/components/BasicLayout.js:4
 Now I can pull in data from my markdown post. Change src/templates/blog-post.js to:
 
 I stop before the last step which is to link to my new pages from the index page.
+color
+#ffb238 = orange
+##8a4baf = purple
+
