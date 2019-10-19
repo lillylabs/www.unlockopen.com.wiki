@@ -18,7 +18,7 @@ git commit -a -m "yarn format" #9
 
 git commit -a -m "Delete unused/unneeded code #6"
 
-
+# Make the md pages work (index, list, quotes)
 
 I used the code example in the gatsby tutorial #7 right over this headline 
 ## creating-pages 
