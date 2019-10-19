@@ -22,7 +22,7 @@ git commit -a -m "Delete unused/unneeded code #6"
 
 ![Hat tip to Jabba the slug 
 [http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600)
- ](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600)
+ ]
 
 (Hat tip to 
 [http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600))
