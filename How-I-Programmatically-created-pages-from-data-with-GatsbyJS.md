@@ -20,6 +20,13 @@ git commit -a -m "Delete unused/unneeded code #6"
 
 ## Make the md pages work (index, list, quotes) first I get help from the boss of slugs to create my own slugs
 
+![Hat tip to Jabba the slug and his buddies in  [http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600]](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600)
+
+
+
+
+
+----
 ![Hat tip to Jabba the slug 
 [http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600)
  ]
