@@ -81,6 +81,7 @@ color
 Make the js pages work (404, info, brand-guidelines) #2 [#2](https://github.com/olavea/unlockopen.com/issues/2)
 Fix gatsby-plugin-typography problem #7
 =check
-Fix all console warnings #8 [#8](https://github.com/olavea/unlockopen.com/issues/8)
+
+### Fix all console warnings #8 [#8](https://github.com/olavea/unlockopen.com/issues/8)
 see issue [#8](https://github.com/olavea/unlockopen.com/issues/8) for details 
 
