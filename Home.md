@@ -18,10 +18,10 @@ git commit -a -m "yarn format" #9
 
 git commit -a -m "Delete unused/unneeded code #6"
 
-# Make the md pages work (index, list, quotes)
+## Make the md pages work (index, list, quotes)
 
 I used the code example in the gatsby tutorial #7 right over this headline 
-## creating-pages 
+### creating-pages 
 (https://www.gatsbyjs.org/tutorial/part-seven/#creating-pages)
 
 I restarted the development server and refreshed GraphiQL. Then I ran this GraphQL query to see my new slugs. 
