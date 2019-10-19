@@ -24,16 +24,8 @@ git commit -a -m "Delete unused/unneeded code #6"
 
 
 
+[Hat tip to Jabba the slug and the rest of Star Wars Galaxy of Heroes Forums › Guild Recruitment](https://forums.galaxy-of-heroes.starwars.ea.com/discussion/41110/space-slugs-alliance-is-recruiting-across-4-guilds/p2)
 
-
-----
-![Hat tip to Jabba the slug 
-[http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600)
- ]
-
-(Hat tip to 
-[http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600](http://mightyjabba.files.wordpress.com/2010/05/slug_life_shirt2.jpg?w=600))
-(Hat tip to https://forums.galaxy-of-heroes.starwars.ea.com/discussion/41110/space-slugs-alliance-is-recruiting-across-4-guilds/p2)
 
 I used the code example in the gatsby tutorial #7 right over this headline to create slugs
 
